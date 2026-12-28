@@ -21,7 +21,7 @@
         </p>
         <div class="lp-actions">
             <a href="{{ url_for('register') }}" class="lp-btn">Create free account</a>
-            <a href="#how-it-works" class="lp-btn">See how it works</a>
+            <a href="#how-it-works" class="lp-btn" data-video-open>See how it works</a>
         </div>
     </div>
 
@@ -93,4 +93,16 @@
     </div>
 </section>
 
+<div class="video-modal" id="video-modal" role="dialog" aria-modal="true" aria-label="How Spendly works" hidden>
+    <div class="video-modal-content">
+        <button type="button" class="video-modal-close" aria-label="Close video" data-video-close>&times;</button>
+        <div class="video-modal-frame"
+             data-video-src="https://www.youtube-nocookie.com/embed/M7lc1UVf-VE?autoplay=1&rel=0"></div>
+    </div>
+</div>
+
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/landing.js') }}"></script>
 {% endblock %}
